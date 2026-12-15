@@ -23,7 +23,7 @@ Install [Diff and Patch Viewer from the Obsidian Community plugin directory](htt
 ```bash
 npm ci
 ./scripts/check.sh
-npm run sync:test-vault
+npm run sync:test-vault -- path/to/obsidian-test-vault/.obsidian/plugins/diff-patch-viewer
 npm run smoke:cdp
 ```
 
@@ -33,7 +33,7 @@ npm run smoke:cdp
 path/to/obsidian-test-vault/.obsidian/plugins/diff-patch-viewer
 ```
 
-The default target is `DEFAULT_TARGET` in `scripts/sync-test-vault.mjs`. The sync script refuses `Syncthing/vault` targets.
+There is no default target: without the path argument the script stops with a message. It refuses any path that does not end in that plugin folder, and a test vault that sits inside another vault.
 
 
 [Obsidian 1.15.1 assessment: checked source, local results and remaining host validation](docs/obsidian-1.15.1.md).
