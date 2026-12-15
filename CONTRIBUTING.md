@@ -24,7 +24,7 @@ For manual testing, copy the built runtime files into `.obsidian/plugins/diff-pa
 - Keep the plugin one-purpose.
 - Do not add network APIs in runtime plugin code.
 - Do not add clipboard access without explicit user action and documentation.
-- Do not use the main Life OS vault for plugin development or testing.
+- Do not use your main vault for plugin development or testing.
 - Run `./scripts/check.sh` before opening a PR.
 
 ## Release assets
