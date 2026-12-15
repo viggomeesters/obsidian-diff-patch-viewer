@@ -4,11 +4,7 @@
 
 ## Checks
 
-- [ ] `npm run lint`
-- [ ] `npm run typecheck`
-- [ ] `npm test`
-- [ ] `npm run build`
-- [ ] `npm run community:check`
+- [ ] `./scripts/check.sh`
 - [ ] diff/patch rendering smoke
 - [ ] Tested `.diff` and `.patch` rendering
 - [ ] Plugin remains read-only and separate from Git Viewer
