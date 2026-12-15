@@ -21,11 +21,8 @@ Install [Diff and Patch Viewer from the Obsidian Community plugin directory](htt
 ## Development
 
 ```bash
-npm install
-npm run lint
-npm run typecheck
-npm test
-npm run build
+npm ci
+./scripts/check.sh
 npm run sync:test-vault
 npm run smoke:cdp
 ```

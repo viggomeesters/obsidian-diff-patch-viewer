@@ -3,14 +3,10 @@
 Use the Windows-local `obsidian-test-vault`; do not use the main Life OS vault.
 
 ```bash
-npm install
-npm run lint
-npm run typecheck
-npm test
-npm run build
+npm ci
+./scripts/check.sh
 npm run sync:test-vault
 npm run smoke:cdp
-npm run community:check
 ```
 
 Expected:
