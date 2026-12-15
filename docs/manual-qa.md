@@ -1,6 +1,6 @@
 # Manual QA
 
-Use the Windows-local `obsidian-test-vault`; do not use the main Life OS vault.
+Use the Windows-local `obsidian-test-vault`; do not use your main vault.
 
 ```bash
 npm ci

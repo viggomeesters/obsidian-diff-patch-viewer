@@ -13,7 +13,7 @@ Before submission:
 - `README.md`, `LICENSE`, `CONTRIBUTING.md`, and `SECURITY.md` are present.
 - `npm run lint`, `npm run typecheck`, `npm test`, `npm run build`, and `npm run community:check` pass.
 - Release assets include `main.js`, `manifest.json`, and `styles.css`.
-- Test-vault smoke has been run outside the main Life OS vault.
+- Test-vault smoke has been run outside your main vault.
 
 Official references:
 
