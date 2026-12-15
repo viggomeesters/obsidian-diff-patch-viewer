@@ -5,7 +5,7 @@ Use the Windows-local `obsidian-test-vault`; do not use the main Life OS vault.
 ```bash
 npm ci
 ./scripts/check.sh
-npm run sync:test-vault
+npm run sync:test-vault -- path/to/obsidian-test-vault/.obsidian/plugins/diff-patch-viewer
 npm run smoke:cdp
 ```
 
