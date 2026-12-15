@@ -20,7 +20,14 @@ const normalized = target.replaceAll("\\", "/").toLowerCase();
 if (!normalized.endsWith(`/${PLUGIN_FOLDER}`)) {
   throw new Error(`Refusing unsafe target. Expected a path ending in ${PLUGIN_FOLDER}, got: ${target}`);
 }
-await assertNotInsideAnotherVault(path.resolve(target, "../../.."), target);
+const vaultRoot = path.resolve(target, "../../..");
+if (path.basename(vaultRoot).toLowerCase() !== TEST_VAULT_NAME) {
+  throw new Error(`Refusing unsafe target. Expected a path ending in ${PLUGIN_FOLDER}, got: ${target}`);
+}
+if (!(await fs.stat(vaultRoot).catch(() => null))?.isDirectory()) {
+  throw new Error(`Test vault not found: ${vaultRoot}`);
+}
+await assertNotInsideAnotherVault(vaultRoot, target);
 
 await fs.mkdir(target, { recursive: true });
 const copied = [];
