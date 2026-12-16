@@ -6,8 +6,8 @@
   "author": "Viggo Meesters",
   "type": "module",
   "scripts": {
-    "build": "node esbuild.config.mjs production",
-    "dev": "node esbuild.config.mjs",
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --dev",
     "lint": "node scripts/lint.mjs && eslint . --max-warnings=0",
     "typecheck": "tsc --noEmit",
     "test": "npm run build:test && node --test tests/*.test.mjs",
